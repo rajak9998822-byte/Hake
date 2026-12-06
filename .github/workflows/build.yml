@@ -18,6 +18,7 @@ jobs:
           gradle-version: 8.2
       - name: Build
         run: |
+          unzip -o *.zip
           F=$(find . -name settings.gradle.kts | head -1)
           echo "Found: $F"
           cd "$(dirname "$F")"
